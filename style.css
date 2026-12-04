@@ -14,39 +14,20 @@
 }
 .profile-links a { padding-block: .35rem; }
 .profile-links a:hover, .profile-links a:focus-visible { text-decoration: underline; }
-@media (max-width: 640px) {
-  .bar { flex-wrap: wrap; gap: .5rem; }
-  .bar > nav { flex-basis: 100%; justify-content: flex-start; gap: 1.5rem; }
-}
-
-.bar { position: relative; }
-.contact-menu summary {
-  cursor: pointer;
-  color: var(--green);
-  font-size: .875rem;
-  font-weight: 600;
-  padding: .35rem 0;
-}
-.contact-menu summary:hover { text-decoration: underline; }
-.contact-menu summary:focus-visible { outline: 3px solid #cb7b21; outline-offset: 4px; }
+.bar { flex-wrap: wrap; gap: .75rem 1.5rem; }
+.identity { flex-wrap: wrap; max-width: 100%; }
 .contact-details {
-  position: absolute;
-  z-index: 2;
-  margin-top: .55rem;
   display: grid;
-  gap: .85rem;
-  padding: 1rem 1.25rem;
-  max-width: 100%;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: .4rem;
-  box-shadow: 0 .4rem 1.2rem #172d281a;
-  font-style: normal;
+  gap: .15rem;
+  padding-inline-start: 1.15rem;
+  border-inline-start: 1px solid var(--line);
+  font-size: .875rem;
+  font-style: italic;
+  color: var(--green);
 }
-.contact-details span { display: block; color: var(--green); font-size: .875rem; }
 .contact-details a { overflow-wrap: anywhere; }
-@media (max-width: 760px) {
-  .identity { flex-wrap: wrap; gap: .6rem; }
-  .profile-links { gap: .7rem; padding-inline-start: .6rem; }
-  .contact-details { inset-inline-start: 0; width: max-content; }
+@media (max-width: 640px) {
+  .identity { gap: .6rem 1rem; }
+  .contact-details { flex-basis: 100%; padding-inline-start: 0; border: 0; }
+  .bar > nav { flex-basis: 100%; justify-content: flex-start; gap: 1.5rem; }
 }
