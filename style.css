@@ -14,20 +14,26 @@
 }
 .profile-links a { padding-block: .35rem; }
 .profile-links a:hover, .profile-links a:focus-visible { text-decoration: underline; }
-.bar { flex-wrap: wrap; gap: .75rem 1.5rem; }
-.identity { flex-wrap: wrap; max-width: 100%; }
+.bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .65rem 1.5rem;
+}
+.identity { min-width: 0; flex-wrap: wrap; }
 .contact-details {
+  grid-column: 1 / -1;
   display: grid;
   gap: .15rem;
-  padding-inline-start: 1.15rem;
-  border-inline-start: 1px solid var(--line);
+  padding-top: .6rem;
+  border-top: 1px solid var(--line);
+  color: var(--green);
   font-size: .875rem;
   font-style: italic;
-  color: var(--green);
 }
 .contact-details a { overflow-wrap: anywhere; }
 @media (max-width: 640px) {
+  .bar { grid-template-columns: minmax(0, 1fr); }
+  .bar > nav { justify-content: flex-start; gap: 1.5rem; }
   .identity { gap: .6rem 1rem; }
-  .contact-details { flex-basis: 100%; padding-inline-start: 0; border: 0; }
-  .bar > nav { flex-basis: 100%; justify-content: flex-start; gap: 1.5rem; }
 }
