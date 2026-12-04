@@ -16,24 +16,46 @@
 .profile-links a:hover, .profile-links a:focus-visible { text-decoration: underline; }
 .bar {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
   align-items: center;
-  gap: .65rem 1.5rem;
+  gap: 1.4rem;
 }
-.identity { min-width: 0; flex-wrap: wrap; }
 .contact-details {
-  grid-column: 1 / -1;
   display: grid;
-  gap: .15rem;
-  padding-top: .6rem;
-  border-top: 1px solid var(--line);
+  gap: .12rem;
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 1.4rem;
   color: var(--green);
-  font-size: .875rem;
-  font-style: italic;
+  font: italic .875rem/1.5 "Segoe UI", Arial, sans-serif;
+  min-width: 0;
 }
-.contact-details a { overflow-wrap: anywhere; }
-@media (max-width: 640px) {
-  .bar { grid-template-columns: minmax(0, 1fr); }
-  .bar > nav { justify-content: flex-start; gap: 1.5rem; }
-  .identity { gap: .6rem 1rem; }
+.contact-details div {
+  display: grid;
+  grid-template-columns: 3.1rem minmax(0, 1fr);
+}
+.contact-details a { overflow-wrap: anywhere; justify-self: start; }
+@media (max-width: 56rem) {
+  .bar {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    gap: .5rem 1rem;
+  }
+  .bar > nav { grid-area: 1 / 2; }
+  .contact-details { grid-column: 1 / -1; border: 0; padding: 0; }
+}
+@media (max-width: 36rem) {
+  .bar { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+  .identity { flex-wrap: wrap; gap: .6rem 1rem; }
+  .bar > nav {
+    grid-area: auto;
+    justify-content: flex-start;
+    gap: 1.5rem;
+    margin-top: .1rem;
+    border-top: 1px solid var(--line);
+    padding-top: .6rem;
+  }
+}
+@media (max-width: 22rem) {
+  .bar { width: calc(100% - 1.5rem); }
+  .contact-details { font-size: .8125rem; }
+  .contact-details div { grid-template-columns: 2.75rem minmax(0, 1fr); }
 }
