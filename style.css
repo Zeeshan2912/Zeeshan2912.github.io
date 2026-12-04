@@ -55,7 +55,7 @@
   }
 }
 @media (max-width: 22rem) {
-  .bar { width: calc(100% - 1.5rem); }
+  .contact-details a { letter-spacing: -.025em; }
   .contact-details { font-size: .8125rem; }
-  .contact-details div { grid-template-columns: 2.75rem minmax(0, 1fr); }
+  .contact-details div { grid-template-columns: 2.5rem minmax(0, 1fr); }
 }
