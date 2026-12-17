@@ -34,7 +34,7 @@
   grid-template-columns: 3.1rem minmax(0, 1fr);
 }
 .contact-details a { overflow-wrap: anywhere; justify-self: start; }
-@media (max-width: 56rem) {
+@media (max-width: 65rem) {
   .bar {
     grid-template-columns: minmax(0, 1fr) max-content;
     gap: .5rem 1rem;
@@ -42,9 +42,10 @@
   .bar > nav { grid-area: 1 / 2; }
   .contact-details { grid-column: 1 / -1; border: 0; padding: 0; }
 }
-@media (max-width: 36rem) {
+@media (max-width: 39rem) {
   .bar { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
-  .identity { flex-wrap: wrap; gap: .6rem 1rem; }
+  .identity { flex-wrap: wrap; gap: .6rem; }
+  .profile-links { flex-wrap: wrap; gap: .65rem; padding-inline-start: .6rem; }
   .bar > nav {
     grid-area: auto;
     justify-content: flex-start;
@@ -55,6 +56,8 @@
   }
 }
 @media (max-width: 22rem) {
+  .brand { font-size: 1.5rem; }
+  .profile-links { gap: .5rem; }
   .contact-details a { letter-spacing: -.025em; }
   .contact-details { font-size: .8125rem; }
   .contact-details div { grid-template-columns: 2.5rem minmax(0, 1fr); }
