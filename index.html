@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mohammed Zeeshan Khan | AI Engineer</title>
-<meta name="description" content="AI engineering projects by Mohammed Zeeshan Khan, spanning retrieval, language model evaluation and multi-agent research.">
-<meta name="theme-color" content="#172d28"><link rel="stylesheet" href="style.css?v=profiles-6">
+<meta name="description" content="AI engineering projects by Mohammed Zeeshan Khan, spanning retrieval-augmented generation, LLM evaluation and agent workflows.">
+<meta name="theme-color" content="#172d28"><link rel="stylesheet" href="style.css?v=career-1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -13,33 +13,57 @@
   <div><span>Mobile:</span> <a href="tel:+919811889038">+91 98118 89038</a></div>
 </address><nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a></nav></div></header>
 <main id="main">
-<section class="hero"><div class="intro"><p class="eyebrow">AI engineer &nbsp;/&nbsp; India</p><h1>Mohammed<br><em>Zeeshan</em> Khan</h1><p class="lede">I build systems that find evidence in documents, check what a model says, and bring people into the decisions that need them.</p><div class="hero-actions">
+<section class="hero"><div class="intro"><p class="eyebrow">AI engineer &nbsp;/&nbsp; Ghaziabad, India</p><h1>Mohammed<br><em>Zeeshan</em> Khan</h1><p class="lede">I build Python applications for policy search and invoice review. I test when a model has enough evidence to answer and when a reviewer should step in.</p>
+<p class="availability">Open to relocation and remote, hybrid or on-site work.</p><div class="hero-actions">
   <a class="button" href="#work">Explore my projects</a>
-  <a class="button resume" href="assets/Mohammed_Zeeshan_Khan_AI_Engineer.pdf" download="Mohammed_Zeeshan_Khan_AI_Engineer.pdf">Download résumé (PDF)</a>
-</div></div><figure><img src="assets/zeeshan.png" alt="Mohammed Zeeshan Khan" width="360" height="360"><figcaption>Retrieval · Evaluation · Automation</figcaption></figure></section>
+  <a class="button resume" href="assets/Mohammed_Zeeshan_Khan_AI_Engineer.pdf?v=career-1" download="Mohammed_Zeeshan_Khan_AI_Engineer_Resume.pdf">Download résumé (PDF)</a>
+</div></div><figure><img src="assets/zeeshan.png" alt="Mohammed Zeeshan Khan" width="360" height="360"><figcaption>RAG · LLM evaluation · Agent workflows</figcaption></figure></section>
 <section id="work" class="section"><p class="eyebrow">Engineering portfolio</p><h2>Selected projects</h2><div class="projects">
-<article><p class="tag">Information retrieval</p><h3>PolicyLens</h3><p>When a policy changes, the version matters. PolicyLens uses hybrid search to ground answers in versioned policy documents and includes a reproducible CPU benchmark for retrieval.</p><a href="https://github.com/Zeeshan2912/PolicyLens">Explore PolicyLens on GitHub</a></article>
-<article><p class="tag">Document automation</p><h3>InvoiceTrace</h3><p>A local-first workflow for matching invoices against purchase orders. Reviewers can inspect the source evidence behind a match, resolve discrepancies, and trace each decision in an audit record.</p><a href="https://github.com/Zeeshan2912/invoicetrace">Explore InvoiceTrace on GitHub</a></article>
-<article><p class="tag">Agent orchestration</p><h3>AI Research Assistant</h3><p>A multi-agent research workflow built with CrewAI and LangChain. Agents gather material, draft structured summaries, and check claims before assembling a report with charts and tables.</p><a href="https://github.com/Zeeshan2912/Multi-Agent-AI-Research-Assistant">Explore the assistant on GitHub</a></article>
+<article>
+  <p class="tag">Retrieval-augmented generation</p>
+  <h3>PolicyLens</h3>
+  <p>I combined BM25 and MiniLM vector search using reciprocal rank fusion, then reranked results with a cross-encoder to find policy clauses in effect on a given date.</p>
+  <p>In one test, a traveller asked about supper in the UK. The top passage listed £28 for an “evening meal”, yet the app declined to answer. I traced the problem to how the app selected evidence.</p>
+  <p>Across <strong>46 synthetic questions</strong>, the revised rules let the app answer six questions it had previously declined. It also stopped quoting hotel rates for two parking questions. The vector search rankings stayed the same.</p>
+  <a href="https://github.com/Zeeshan2912/PolicyLens">Explore PolicyLens on GitHub</a>
+</article>
+<article>
+  <p class="tag">Invoice reconciliation and human review</p>
+  <h3>InvoiceTrace</h3>
+  <p>I built a LangGraph workflow that reads invoice fields with OCR, looks up purchase orders through a read-only MCP tool and records reviewer decisions in PostgreSQL.</p>
+  <p>The workflow correctly classified <strong>30 of 32 fields</strong> across eight synthetic invoices, including cases with missing or ambiguous totals. Eight unit tests and eight integration tests covered scenarios such as duplicate uploads and competing reviews.</p>
+  <p>In a separate local test, I restarted the API while an invoice awaited approval. A reviewer reopened and approved the same case. Uploading the invoice again left a single decision in the audit record.</p>
+  <a href="https://github.com/Zeeshan2912/invoicetrace">Explore InvoiceTrace on GitHub</a>
+</article>
 </div></section>
 <section id="experience" class="section career"><div><p class="eyebrow">Background</p><h2>Experience</h2></div><div class="timeline">
 <div>
-  <small>Jan 2026 – Mar 2026 · Spectrum Consultants | NVIDIA client engagement</small>
-  <h3>Associate Prompt Engineer, generative AI evaluation</h3>
-  <p>Evaluated multi-turn model responses for hallucinations, consistency with prior context, and adherence to safety criteria. Refined prompts and assessed evaluation dataset quality.</p>
+  <small>Jan 2026 – Mar 2026 · Spectrum Consultants</small>
+  <h3>Associate Prompt Engineer</h3>
+  <p>Evaluated multi-turn responses for NVIDIA, checking for hallucinations, contradictions with prior messages and violations of safety criteria. Refined prompts and reviewed evaluation datasets for quality and consistency.</p>
 </div>
 <div>
   <small>Apr 2025 – Present · Self-directed projects</small>
   <h3>Independent AI Engineer</h3>
-  <p>Built Python and FastAPI applications for hybrid retrieval and stateful agent workflows. Containerized Llama 3 8B serving with vLLM and Docker.</p>
+  <p>Built Python and FastAPI applications for document retrieval and stateful agent workflows. Containerized Llama 3 8B with Docker and served it locally using vLLM.</p>
 </div>
 <div>
-  <small>May 2024 – Mar 2025</small>
-  <h3>Applied AI &amp; ML engagements</h3>
-  <p><strong>Cognifyz Technologies (Feb–Mar 2025):</strong> Fine-tuned Llama 2 using QLoRA and used Pinecone for retrieval.</p>
-  <p><strong>iNeuron (May 2024–Feb 2025):</strong> Worked with dense embeddings and convolutional models for age and emotion detection.</p>
+  <small>Feb 2025 – Mar 2025 · Cognifyz Technologies</small>
+  <h3>LLM fine-tuning and retrieval</h3>
+  <p>Fine-tuned Llama 2 using QLoRA and used Pinecone for vector retrieval.</p>
+</div>
+<div>
+  <small>May 2024 – Feb 2025 · iNeuron</small>
+  <h3>Applied machine learning</h3>
+  <p>Worked with dense embeddings and convolutional neural networks for age and emotion detection.</p>
 </div>
 </div></section>
-<section class="section credentials"><div><p class="eyebrow">Technical focus</p><h2>Toolkit</h2><p>Python, PyTorch and Hugging Face for model development. LangChain, Pinecone and FAISS for retrieval. FastAPI, Docker and MLflow for serving models and tracking experiments.</p></div><div><p class="eyebrow">Academic background</p><h2>Education</h2><p><strong>Master of Computer Applications</strong><br>ABES Engineering College · 2021–2023</p><p><strong>Bachelor of Computer Applications</strong><br>Institute of Professional Excellence and Management · 2018–2021</p></div></section>
+<section class="section credentials"><div>
+  <p class="eyebrow">Technical focus</p><h2>Toolkit</h2>
+  <p><strong>Programming and data</strong><br>Python, SQL, FastAPI, REST APIs, PostgreSQL, Redis</p>
+  <p><strong>Retrieval and search</strong><br>BM25, dense embeddings, FAISS, Pinecone, cross-encoder reranking</p>
+  <p><strong>LLM evaluation</strong><br>Multi-turn consistency, hallucination detection, safety assessment, prompt refinement</p>
+  <p><strong>Models and deployment</strong><br>PyTorch, Hugging Face, QLoRA, LangGraph, vLLM, Docker, Prometheus, Grafana</p>
+</div><div><p class="eyebrow">Academic background</p><h2>Education</h2><p><strong>Master of Computer Applications</strong><br>ABES Engineering College · 2021–2023</p><p><strong>Bachelor of Computer Applications</strong><br>Institute of Professional Excellence and Management · 2018–2021</p></div></section>
 </main>
 </body></html>
